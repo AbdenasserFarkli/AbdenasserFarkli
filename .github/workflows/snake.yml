@@ -1,4 +1,3 @@
-
 name: Generate Snake
 
 on:
@@ -22,7 +21,7 @@ jobs:
           github_user_name: AbdenasserFarkli
           outputs: |
             dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark&color_snake=60A5FA
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#74fcb0&color_dots=#161b22,#124732,#196547,#2e9d60,#68de94
 
       - name: Publish Snake
         uses: crazy-max/ghaction-github-pages@v4
