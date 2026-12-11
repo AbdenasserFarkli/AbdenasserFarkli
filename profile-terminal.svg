@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="330" viewBox="0 0 980 330" role="img" aria-labelledby="title desc">
+  <title id="title">Abdenasser Farkli</title>
+  <desc id="desc">A green terminal banner for a software development student at YouCode, with an animated isometric AF monogram.</desc>
+  <defs>
+    <linearGradient id="panel" x2="1" y2="1"><stop stop-color="#101e19"/><stop offset="1" stop-color="#07110e"/></linearGradient>
+    <linearGradient id="top" x2=".7" y2="1"><stop stop-color="#a2ffcb"/><stop offset="1" stop-color="#35c48b"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#45efa4" stop-opacity=".24"/><stop offset="1" stop-color="#45efa4" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#355e4a" stroke-opacity=".42"/></pattern>
+    <clipPath id="frame"><rect x="1" y="1" width="978" height="328" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .float { animation: float 5s ease-in-out infinite; }
+    .pulse { animation: pulse 3s ease-in-out infinite; }
+    @keyframes float { 0%,100% { transform:translateY(-4px) } 50% { transform:translateY(6px) } }
+    @keyframes pulse { 0%,100% { opacity:1 } 50% { opacity:.4 } }
+    @media (prefers-reduced-motion: reduce) { .float,.pulse { animation:none } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="980" height="330" fill="url(#panel)"/>
+    <path d="M575 50H980V330H575Z" fill="url(#grid)"/>
+    <ellipse cx="780" cy="190" rx="213" ry="145" fill="url(#light)"/>
+    <path d="M0 50H980M575 50V330" stroke="#325544" fill="none"/>
+    <g fill="#86f3b7"><circle cx="32" cy="25" r="4" opacity=".38"/><circle cx="48" cy="25" r="4" opacity=".7"/><circle cx="64" cy="25" r="4"/></g>
+    <text x="87" y="31" fill="#aec9ba" font-family="monospace" font-size="17">~/abdenasserfarkli</text>
+    <g fill="#effcf5" font-family="system-ui, sans-serif" font-size="62" font-weight="750">
+      <text x="43" y="133">Abdenasser</text><text x="43" y="197">Farkli<tspan fill="#86f3b7">.</tspan></text>
+    </g>
+    <text x="46" y="239" fill="#bad5c7" font-family="system-ui, sans-serif" font-size="24">Software development student</text>
+    <circle class="pulse" cx="54" cy="277" r="5" fill="#86f3b7"/>
+    <text x="70" y="284" fill="#9ff1c3" font-family="monospace" font-size="19">YouCode (UM6P) · Morocco</text>
+    <g fill="none" stroke="#5cbd8a" opacity=".5">
+      <path d="M641 238 777 305 913 238 777 171Z M676 238 777 288 878 238 777 188Z M711 238 777 271 843 238 777 205Z M641 238H616V217 M913 238H938V198"/>
+    </g>
+    <g class="float" stroke="#9afcc5" stroke-linejoin="round">
+      <path d="M777 74 868 121 777 169 686 121Z" fill="url(#top)"/>
+      <path d="M686 121 777 169 777 250 686 202Z" fill="#17624a"/>
+      <path d="M777 169 868 121 868 202 777 250Z" fill="#10382b"/>
+      <path d="M710 196 728 160 746 214 M716 185 740 198 M808 214V170L842 152 M808 188 834 175" fill="none" stroke="#ecfff4" stroke-width="5" stroke-linecap="round"/>
+      <path d="M752 121 777 108 802 121 777 134Z" fill="#287652" stroke="#ddffeb"/>
+    </g>
+    <g fill="#86f3b7"><circle cx="616" cy="217" r="3"/><circle cx="938" cy="198" r="3"/></g>
+  </g>
+  <rect x="1" y="1" width="978" height="328" rx="22" fill="none" stroke="#396450"/>
+</svg>
