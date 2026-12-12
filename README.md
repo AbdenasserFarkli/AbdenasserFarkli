@@ -1,110 +1,95 @@
 <div align="center">
 
-<img src="./profile-terminal.svg" width="100%" alt="Abdenasser Farkli — Software development student at YouCode" />
+# Abdenasser Farkli
 
-<img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&amp;size=22&amp;duration=2700&amp;pause=850&amp;color=5DEBA0&amp;center=true&amp;vCenter=true&amp;width=760&amp;lines=%3E%20booting%20developer%20profile%20...%20%5BOK%5D;Software%20development%20student%20%40%20YouCode;Vanilla%20JavaScript%20%C2%B7%20REST%20APIs%20%C2%B7%20responsive%20UI;Now%20learning%20SQL%2C%20MySQL%20and%20relational%20modelling" alt="Software development student at YouCode. JavaScript, REST APIs, responsive interfaces. Currently learning SQL and MySQL." />
+<img src="./profile-hero.svg" width="100%" alt="Green terminal-inspired banner featuring a portrait of Abdenasser Farkli, software development student at YouCode (UM6P), Morocco" />
 
-<br />
-
-<img src="https://komarev.com/ghpvc/?username=AbdenasserFarkli&amp;style=for-the-badge&amp;color=17864e&amp;label=VISITORS" alt="Visitors" />
-<img src="https://img.shields.io/github/followers/AbdenasserFarkli?style=for-the-badge&amp;color=23704c&amp;labelColor=0b1913&amp;label=FOLLOWERS&amp;logo=github" alt="GitHub followers" />
-<img src="https://img.shields.io/badge/CURRENT_FOCUS-SQL_%26_MySQL-218655?style=for-the-badge&amp;labelColor=0b1913" alt="Current focus: SQL and MySQL" />
+<p><a href="#selected-projects">Projects</a> · <a href="#javascript-challenge">JavaScript challenge</a> · <a href="#github-activity">GitHub activity</a> · <a href="https://www.linkedin.com/in/abdenasser-farkli/">LinkedIn</a></p>
 
 </div>
 
-<br />
+I study software development at YouCode (UM6P). I build responsive JavaScript apps, connect them to web APIs, and use Git on team projects. Right now I’m learning SQL and MySQL, starting with keys, relationships, and relational modelling.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:081510,75:12412e,100:23704c&amp;height=62&amp;text=01%20%20%2F%20%20PLAYER%20PROFILE&amp;fontColor=9ef5c5&amp;fontSize=23&amp;fontAlign=23&amp;fontAlignY=53" width="100%" alt="Player profile" />
+## Selected projects
 
-<div align="center">
+### FloraDesk
+
+A nursery dashboard I built at YouCode. Staff can search plants, update stock, and look up their city’s weather. I reused the same form for adding and editing plants and kept the stock totals in sync with the inventory.
+
+<a href="https://abdenasserfarkli.github.io/FloraDesk-/"><img src="https://raw.githubusercontent.com/AbdenasserFarkli/FloraDesk-/main/docs/images/tableau-de-bord.webp" width="100%" alt="FloraDesk screenshot showing inventory totals and stock controls" /></a>
+
+**Vanilla JavaScript · HTML · CSS · Open-Meteo**  
+[Live demo](https://abdenasserfarkli.github.io/FloraDesk-/) · [Source code](https://github.com/AbdenasserFarkli/FloraDesk-)
+
 <table>
 <tr>
-<td width="190" align="center"><img src="https://avatars.githubusercontent.com/u/326039566?v=4&amp;s=320" width="150" height="150" alt="Photo of Abdenasser Farkli" /></td>
-<td width="530"><h3>Abdenasser Farkli</h3><p><code>@AbdenasserFarkli</code></p><p>Software development student at <strong>YouCode (UM6P)</strong> · Morocco</p><p><strong>Focus</strong> · Front-end development, REST APIs and relational databases</p></td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AbdenasserFarkli/Nour--Academy-Project">Nour Academy ↗</a></h3>
+<p>Team-built registration portal with course filters, form validation, and a monthly total in MAD.</p>
+<sub><b>JavaScript · Tailwind CSS · Vite</b></sub>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AbdenasserFarkli/Application-m-t-o">Application météo ↗</a></h3>
+<p>City search, current weather, daily forecasts, and a retry option when a request fails.</p>
+<sub><b>JavaScript · Open-Meteo · Vite</b></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AbdenasserFarkli/recipe-notebook">Carnet de recettes ↗</a></h3>
+<p>A recipe browser with search, a validated form, and handling for loading, empty results, and API errors.</p>
+<sub><b>JavaScript · Axios · DummyJSON</b></sub>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/AbdenasserFarkli/-Project-Thimdrine">Thimdrine ↗</a></h3>
+<p>A four-page website for a women’s cooperative in Nador and its local products.</p>
+<sub><b>HTML · CSS</b></sub>
+</td>
 </tr>
 </table>
-</div>
 
-> I build web apps with JavaScript at YouCode. In FloraDesk, I built the inventory controls and connected city weather to Open-Meteo. On Nour Academy, I worked with a team on a course registration portal. I also practise OOP with C++ console projects.
+[Also on GitHub: my C++ Bank Management System](https://github.com/AbdenasserFarkli/Project-bank-conole-c-)
 
-<br />
+## Tools and what I’m learning
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:081510,75:12412e,100:23704c&amp;height=62&amp;text=02%20%20%2F%20%20ARSENAL&amp;fontColor=9ef5c5&amp;fontSize=23&amp;fontAlign=23&amp;fontAlignY=53" width="100%" alt="Arsenal" />
+<p><img src="https://skillicons.dev/icons?i=js,html,css,tailwind,vite,git,cpp,mysql&amp;theme=dark&amp;perline=8" width="410" alt="JavaScript, HTML, CSS, Tailwind CSS, Vite, Git, C++ and MySQL" /></p>
 
-<p align="center"><img src="https://skillicons.dev/icons?i=js,html,css,tailwind,vite,git,github,figma,cpp,mysql&amp;theme=dark&amp;perline=10" alt="JavaScript, HTML, CSS, Tailwind CSS, Vite, Git, GitHub, Figma, C++ and MySQL" /></p>
+- **Building with** JavaScript, DOM events, async/await, Fetch, Axios, and Git
+- **Practising** C++ and object-oriented programming through console projects
+- **Learning now** SQL, MySQL, and relational modelling
 
-| Area | Tools and techniques |
-| :--- | :--- |
-| **Front end** | JavaScript, HTML, CSS, Tailwind CSS, Vite, responsive layouts |
-| **API integration** | Fetch, Axios, REST APIs, async/await, loading and error states |
-| **Development workflow** | Git, GitHub, Figma, Jira |
-| **Programming fundamentals** | C++, OOP, vectors, file handling |
-| **Currently learning** | SQL, MySQL, keys, and relational modelling |
+## JavaScript challenge
 
-<br />
+What does this inventory calculation return?
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:081510,75:12412e,100:23704c&amp;height=62&amp;text=03%20%20%2F%20%20MISSION%20LOG&amp;fontColor=9ef5c5&amp;fontSize=23&amp;fontAlign=23&amp;fontAlignY=53" width="100%" alt="Mission log" />
+~~~js
+const stock = [
+  { quantity: 3, price: 20 },
+  { quantity: 0, price: 45 },
+  { quantity: 2, price: 30 }
+];
 
-| EP | Project | What I built | Stack | Links |
-| :---: | :--- | :--- | :--- | :--- |
-| 01 | **FloraDesk** | Plant inventory with stock updates, filters, and city weather. | Vanilla JS · Open-Meteo | [Demo](https://abdenasserfarkli.github.io/FloraDesk-/) · [Code](https://github.com/AbdenasserFarkli/FloraDesk-) |
-| 02 | **Nour Academy** | Team-built course registration portal with filters, validation, and a monthly total. | JS · Tailwind · Vite | [Code](https://github.com/AbdenasserFarkli/Nour--Academy-Project) |
-| 03 | **Application météo** | City suggestions, current conditions, daily forecasts, and retry on request errors. | JS · Open-Meteo · Vite | [Code](https://github.com/AbdenasserFarkli/Application-m-t-o) |
-| 04 | **Carnet de recettes** | Recipe search and validated forms using the DummyJSON API. | JS · Axios · DummyJSON | [Code](https://github.com/AbdenasserFarkli/recipe-notebook) |
-| 05 | **Thimdrine** | A four-page site for a women's cooperative and its products in Nador. | HTML · CSS | [Code](https://github.com/AbdenasserFarkli/-Project-Thimdrine) |
-| 06 | **Bank Management System** | Console app with client accounts, role permissions, and file storage. | C++ | [Code](https://github.com/AbdenasserFarkli/Project-bank-conole-c-) |
-
-<br />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:081510,75:12412e,100:23704c&amp;height=62&amp;text=04%20%20%2F%20%20STORY%20ARC&amp;fontColor=9ef5c5&amp;fontSize=23&amp;fontAlign=23&amp;fontAlignY=53" width="100%" alt="Story arc" />
-
-~~~text
-YouCode · First projects
-  Built multi-page sites and responsive layouts with HTML and CSS.
-
-JavaScript · Interactive apps
-  Added DOM events, form validation and REST APIs to my projects.
-
-Now · Databases
-  Practising SQL and MySQL, from keys and relationships to queries.
-
-Next · Back end
-  Apply those database skills in a web application with PHP.
+stock.reduce((total, plant) => total + plant.quantity * plant.price, 0);
 ~~~
 
-<br />
+<details>
+<summary>Reveal the answer</summary>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:081510,75:12412e,100:23704c&amp;height=62&amp;text=05%20%20%2F%20%20BATTLE%20STATS&amp;fontColor=9ef5c5&amp;fontSize=23&amp;fontAlign=23&amp;fontAlignY=53" width="100%" alt="Battle stats" />
+**120 MAD.** Each plant adds its quantity multiplied by its price. The out-of-stock plant contributes zero.
 
-<div align="center">
+</details>
 
-<img src="https://streak-stats.demolab.com/?user=AbdenasserFarkli&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0b1913&amp;ring=5deba0&amp;fire=5deba0&amp;currStreakLabel=9ef5c5&amp;sideLabels=9ef5c5&amp;dates=b2cbbd" alt="GitHub contribution streak" />
-
-<br />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdenasserFarkli&amp;theme=github_dark" width="100%" alt="GitHub contribution overview" />
-
-<br />
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbdenasserFarkli&amp;theme=github_dark" width="32%" alt="Repositories by language" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=AbdenasserFarkli&amp;theme=github_dark" width="32%" alt="Most used languages by commits" />
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbdenasserFarkli&amp;theme=github_dark" width="32%" alt="GitHub statistics" />
-
-<br /><br />
-
-<img src="https://raw.githubusercontent.com/AbdenasserFarkli/AbdenasserFarkli/output/github-snake-dark.svg" width="100%" alt="Animated snake travelling across my GitHub contributions" />
-
-</div>
-
-<br />
-
-<img src="https://capsule-render.vercel.app/api?type=rect&amp;color=0:081510,75:12412e,100:23704c&amp;height=62&amp;text=06%20%20%2F%20%20OPEN%20COMMS&amp;fontColor=9ef5c5&amp;fontSize=23&amp;fontAlign=23&amp;fontAlignY=53" width="100%" alt="Open comms" />
+## GitHub activity
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Abdenasser_Farkli-218655?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0b1913)](https://www.linkedin.com/in/abdenasser-farkli/)
-[![GitHub](https://img.shields.io/badge/GitHub-See_my_repositories-23704c?style=for-the-badge&logo=github&logoColor=white&labelColor=0b1913)](https://github.com/AbdenasserFarkli?tab=repositories)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=AbdenasserFarkli&amp;theme=github_dark" width="100%" alt="GitHub activity over time" />
+<br />
+<img src="https://streak-stats.demolab.com/?user=AbdenasserFarkli&amp;theme=github-dark-blue&amp;hide_border=true&amp;background=0b1913&amp;ring=5deba0&amp;fire=5deba0&amp;currStreakLabel=9ef5c5&amp;sideLabels=9ef5c5&amp;dates=b2cbbd" width="56%" alt="GitHub contribution streak" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbdenasserFarkli&amp;theme=github_dark" width="38%" alt="Repositories by language" />
+<br />
+<img src="https://raw.githubusercontent.com/AbdenasserFarkli/AbdenasserFarkli/output/github-snake-dark.svg" width="100%" alt="Green animated snake crossing my GitHub contributions" />
+
+[Browse my repositories](https://github.com/AbdenasserFarkli?tab=repositories) · [Connect on LinkedIn](https://www.linkedin.com/in/abdenasser-farkli/)
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:081510,55:144c34,100:4cbb7f&amp;height=105&amp;section=footer" width="100%" alt="" />
