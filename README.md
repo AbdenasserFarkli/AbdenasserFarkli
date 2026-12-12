@@ -12,13 +12,6 @@ I study software development at YouCode (UM6P). I build responsive JavaScript ap
 
 ## Selected projects
 
-### FloraDesk
-
-A nursery dashboard I built at YouCode. Staff can search plants, update stock, and look up their city’s weather. I reused the same form for adding and editing plants and kept the stock totals in sync with the inventory.
-
-**Vanilla JavaScript · HTML · CSS · Open-Meteo**  
-[Live demo](https://abdenasserfarkli.github.io/FloraDesk-/) · [Source code](https://github.com/AbdenasserFarkli/FloraDesk-)
-
 <table>
 <tr>
 <td width="50%" valign="top">
