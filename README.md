@@ -2,7 +2,7 @@
 
 # Abdenasser Farkli
 
-<img src="./profile-hero.svg" width="100%" alt="Green terminal-inspired banner featuring a portrait of Abdenasser Farkli, software development student at YouCode (UM6P), Morocco" />
+<img src="./profile-hero.svg" width="100%" alt="Green terminal-inspired banner featuring a 3D programmer-android portrait of Abdenasser Farkli, software development student at YouCode (UM6P), Morocco" />
 
 <p><a href="#selected-projects">Projects</a> · <a href="#javascript-challenge">JavaScript challenge</a> · <a href="#github-activity">GitHub activity</a> · <a href="https://www.linkedin.com/in/abdenasser-farkli/">LinkedIn</a></p>
 
@@ -15,8 +15,6 @@ I study software development at YouCode (UM6P). I build responsive JavaScript ap
 ### FloraDesk
 
 A nursery dashboard I built at YouCode. Staff can search plants, update stock, and look up their city’s weather. I reused the same form for adding and editing plants and kept the stock totals in sync with the inventory.
-
-<a href="https://abdenasserfarkli.github.io/FloraDesk-/"><img src="https://raw.githubusercontent.com/AbdenasserFarkli/FloraDesk-/main/docs/images/tableau-de-bord.webp" width="100%" alt="FloraDesk screenshot showing inventory totals and stock controls" /></a>
 
 **Vanilla JavaScript · HTML · CSS · Open-Meteo**  
 [Live demo](https://abdenasserfarkli.github.io/FloraDesk-/) · [Source code](https://github.com/AbdenasserFarkli/FloraDesk-)
