@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="135" viewBox="0 0 1200 135" role="img" aria-labelledby="title">
+  <title id="title">Abdenasser Farkli on GitHub</title>
+  <defs>
+    <radialGradient id="glow" cx=".75" cy=".24" r=".8">
+      <stop stop-color="#103621"/>
+      <stop offset="1" stop-color="#050807"/>
+    </radialGradient>
+    <pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 1h5" stroke="#93ffb7" stroke-opacity=".044"/>
+    </pattern>
+    <pattern id="windows" width="16" height="20" patternUnits="userSpaceOnUse">
+      <rect x="4" y="6" width="3" height="4" fill="#35dd72" fill-opacity=".29"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="135" rx="12" fill="url(#glow)" stroke="#296644"/>
+  <path d="M0 110h65V87h33v23h42V69h45v49h84V91h36v18h55v26H0ZM850 135v-25h57V75h49v33h38V90h46v20h55V68h51v35h54v32Z" fill="#0b1b11"/>
+  <rect width="1200" height="135" rx="12" fill="url(#scan)"/>
+  <path d="M53 68h260m574 0h260" stroke="#2c7648"/>
+  <text x="600" y="78" text-anchor="middle" fill="#5bf28c" font-family="'DejaVu Sans Mono', monospace" font-size="27">&lt;/&gt; Abdenasser Farkli</text>
+</svg>

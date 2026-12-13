@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="74" viewBox="0 0 1200 74" role="img" aria-labelledby="title">
+  <title id="title">Contribution activity</title>
+  <rect x="1" y="1" width="1198" height="72" rx="11" fill="#0b1510" stroke="#296644" stroke-width="2"/>
+  <path d="M25 49h7V36h-7zm13 0h7V27h-7zm13 0h7V19h-7z" fill="#56ea8d"/>
+  <text x="75" y="47" font-family="system-ui, 'DejaVu Sans', sans-serif" font-size="25" font-weight="700" fill="#eaffef">Contribution activity</text>
+  <path d="M370 38h799" stroke="#388856" stroke-width="2"/>
+</svg>

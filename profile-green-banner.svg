@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="title">
+  <title id="title">Abdenasser Farkli — YouCode (UM6P), Morocco</title>
+  <defs>
+    <radialGradient id="glow" cx=".75" cy=".24" r=".8">
+      <stop stop-color="#103621"/>
+      <stop offset="1" stop-color="#050807"/>
+    </radialGradient>
+    <pattern id="scan" width="5" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 1h5" stroke="#93ffb7" stroke-opacity=".044"/>
+    </pattern>
+    <pattern id="windows" width="16" height="20" patternUnits="userSpaceOnUse">
+      <rect x="4" y="6" width="3" height="4" fill="#35dd72" fill-opacity=".29"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="380" rx="13" fill="url(#glow)"/>
+  <circle cx="180" cy="154" r="98" fill="#104626" stroke="#1d703f" stroke-width="2"/>
+  <circle cx="180" cy="154" r="81" fill="none" stroke="#45e985" stroke-opacity=".28"/>
+  <path d="M0 380V287h46v-58h40v73h37v-109h48v64h25v-23h47v-85h44v133h30v-66h52v35h39v-85h54v105h40v-38h53v58h53v-41h51V380H0Z" fill="#09160e" stroke="#173922"/>
+  <path d="M0 380V287h46v-58h40v73h37v-109h48v64h25v-23h47v-85h44v133h30v-66h52v35h39v-85h54v105h40v-38h53v58h53v-41h51V380H0Z" fill="url(#windows)"/>
+  <rect width="1200" height="380" rx="13" fill="url(#scan)" stroke="#2c6744"/>
+  <g font-family="system-ui, 'DejaVu Sans', sans-serif">
+    <text x="551" y="95" fill="#effff4" font-size="52" font-weight="800">Abdenasser <tspan fill="#54eb89">Farkli</tspan></text>
+    <text x="555" y="137" fill="#d0e9d8" font-size="20">Software development student · YouCode (UM6P) · Morocco</text>
+    <path d="M555 161h570" stroke="#2a7b49" stroke-width="2"/>
+  </g>
+  <rect x="555" y="192" width="507" height="131" rx="10" fill="#070e09" stroke="#2d8450" stroke-width="2"/>
+  <g font-family="'DejaVu Sans Mono', monospace" font-size="20">
+    <text x="580" y="228" fill="#6bfa9e">&gt; ~/abdenasserfarkli</text>
+    <text x="580" y="261" fill="#d1ecdb">JavaScript · Web APIs · SQL</text>
+    <text x="580" y="294" fill="#d1ecdb">Frontend projects · C++ practice</text>
+    <text x="1102" y="268" fill="#61ed93" font-size="38">&lt;/&gt;</text>
+  </g>
+</svg>
